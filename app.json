@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "mindvault-native",
+    "name": "MindVault",
     "slug": "mindvault-native",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -12,6 +12,7 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.canduzel.mindvault",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -43,6 +44,12 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "30f8dfc4-bb3c-4ef2-9e34-03b85f326c14"
+      }
     }
   }
 }
